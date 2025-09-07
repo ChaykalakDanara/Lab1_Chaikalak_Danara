@@ -1,0 +1,6 @@
+﻿Build started at 23:52...
+1>------ Build started: Project: Lab1_Chaikalak_Danara, Configuration: Debug Any CPU ------
+1>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>Lab1_Chaikalak_Danara -> C:\Users\chayk\source\repos\Lab1_Chaikalak_Danara\bin\Debug\net9.0\Lab1_Chaikalak_Danara.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 23:52 and took 11,306 seconds ==========
